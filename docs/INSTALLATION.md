@@ -4,7 +4,7 @@ Use **standalone MesenCE 2.2.1**, the tested emulator for these packs. [Download
 
 ## Install
 
-1. Download **Top_Gun_HD_v1.0.0.zip** from the game’s Releases page. Leave the ZIP compressed.
+1. Under **Assets** on the [latest Top Gun HD release](https://github.com/kgrant191/top-gun-hd/releases/latest), download the installable **`Top_Gun_HD_v<version>.zip`** pack, not GitHub’s **Source code (zip)**. Leave the pack ZIP compressed.
 2. Open your own supported **ROM in MesenCE**.
 3. Choose **Tools > HD Packs (NES) > Install HD Pack** and select the downloaded ZIP.
 4. When MesenCE reports that installation succeeded, click **OK** to reset the game and load the HD pack.
